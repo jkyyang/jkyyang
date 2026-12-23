@@ -13,13 +13,7 @@ I'm finishing an M.Eng. in computer science at McMaster University, where I also
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%"><a href="https://visnarn.vercel.app"><img src="images/visnarn.webp" width="100%" alt="VisNARN at night: a route from Taylor, Texas to North Little Rock, Arkansas"></a></td>
-<td width="50%"><a href="https://turnerbox.info"><img src="images/turnerbox.webp" width="100%" alt="A bright red TurnerBox on a plant pot among flowers and long grass"></a></td>
-</tr>
-<tr>
-<td valign="top">
+<a href="https://visnarn.vercel.app"><img src="images/visnarn.webp" width="100%" alt="VisNARN at night: a route from Taylor, Texas to North Little Rock, Arkansas"></a>
 
 ### [VisNARN](https://github.com/jkyyang/VisNarn)
 
@@ -27,8 +21,19 @@ A route planner for the North American rail network, on real track.
 
 TypeScript, Node.js, PostgreSQL
 
-</td>
-<td valign="top">
+<br>
+
+<img src="images/meetingrole.webp" width="100%" alt="A MeetingRole meeting: three people, sticky notes on a shared board, and the assistant answering a question with two sources">
+
+### MeetingRole
+
+A meeting room with a live transcript, a shared board and an assistant that cites its sources.
+
+TypeScript, React, LiveKit, MongoDB
+
+<br>
+
+<a href="https://turnerbox.info"><img src="images/turnerbox.webp" width="100%" alt="A bright red TurnerBox on a plant pot among flowers and long grass"></a>
 
 ### [TurnerBox](https://turnerbox.info)
 
@@ -36,26 +41,13 @@ A camera box that watches a garden, made with the Everyday Design Studio at Simo
 
 ESP32-CAM, Django, React, AWS
 
-</td>
-</tr>
-</table>
-
 ## Papers
 
-<table>
-<tr>
-<td><b>2026</b></td>
-<td><a href="https://doi.org/10.1145/3799443">Exploring Collaborative Podcast Creation</a></td>
-<td>Proceedings of the ACM on Human-Computer Interaction</td>
-</tr>
-<tr>
-<td><b>2025</b></td>
-<td><a href="https://doi.org/10.1109/tmc.2025.3545340">ReflexGest: Recognizing Hand Gestures Under VLC-Capable Lamps</a></td>
-<td>IEEE Transactions on Mobile Computing</td>
-</tr>
-<tr>
-<td><b>2024</b></td>
-<td><a href="https://arxiv.org/abs/2404.15909">Learning Long-form Video Prior via Generative Pre-Training</a></td>
-<td>arXiv</td>
-</tr>
-</table>
+[Exploring Collaborative Podcast Creation](https://doi.org/10.1145/3799443)<br>
+2026 · Proceedings of the ACM on Human-Computer Interaction
+
+[ReflexGest: Recognizing Hand Gestures Under VLC-Capable Lamps](https://doi.org/10.1109/tmc.2025.3545340)<br>
+2025 · IEEE Transactions on Mobile Computing
+
+[Learning Long-form Video Prior via Generative Pre-Training](https://arxiv.org/abs/2404.15909)<br>
+2024 · arXiv
