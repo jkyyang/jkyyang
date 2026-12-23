@@ -6,7 +6,7 @@ I build software for messy systems: rail networks, data pipelines, a garden full
 
 ### Projects
 
-<a href="https://visnarn.vercel.app"><img align="left" width="340" src="images/visnarn.webp" alt="VisNARN at night: a route from Taylor, Texas to North Little Rock, Arkansas"></a>
+<a href="https://visnarn.vercel.app"><picture><source media="(max-width: 1011px)" srcset="images/visnarn.webp"><source srcset="images/visnarn.webp 2.8x"><img align="left" src="images/visnarn.webp" alt="VisNARN at night: a route from Taylor, Texas to North Little Rock, Arkansas"></picture></a>
 
 **VisNARN**<br>A route planner for the North American rail network, on real track. Used at Procor (UTLX, Marmon Rail).
 
@@ -14,13 +14,13 @@ TypeScript, Node.js, PostgreSQL
 
 <a href="https://visnarn.vercel.app"><img src="images/open-planner.svg" height="32" alt="Open the planner"></a> <a href="https://github.com/jkyyang/VisNarn"><picture><source media="(prefers-color-scheme: dark)" srcset="images/code-dark.svg"><img src="images/code.svg" height="32" alt="Code"></picture></a><br clear="all">
 
-<picture><img align="left" width="340" src="images/meetingrole.webp" alt="A MeetingRole meeting: three people, sticky notes on a shared board, and the assistant answering a question with two sources"></picture>
+<picture><source media="(max-width: 1011px)" srcset="images/meetingrole.webp"><source srcset="images/meetingrole.webp 2.8x"><img align="left" src="images/meetingrole.webp" alt="A MeetingRole meeting: three people, sticky notes on a shared board, and the assistant answering a question with two sources"></picture>
 
 **MeetingRole**<br>A meeting room with a live transcript, a shared board and an assistant that cites its sources.
 
 TypeScript, React, LiveKit, MongoDB<br clear="all">
 
-<a href="https://turnerbox.info"><img align="left" width="340" src="images/turnerbox.webp" alt="A bright red TurnerBox on a plant pot among flowers and long grass"></a>
+<a href="https://turnerbox.info"><picture><source media="(max-width: 1011px)" srcset="images/turnerbox.webp"><source srcset="images/turnerbox.webp 2.8x"><img align="left" src="images/turnerbox.webp" alt="A bright red TurnerBox on a plant pot among flowers and long grass"></picture></a>
 
 **TurnerBox**<br>A camera box that watches a garden, made with the Everyday Design Studio at Simon Fraser University. I worked on the firmware, server and dashboard.
 
