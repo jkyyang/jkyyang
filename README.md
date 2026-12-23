@@ -1,53 +1,37 @@
-<a href="https://jkyyang.github.io"><img src="banner.svg" width="100%" alt="A green and blue map of North America: a train and a plane both travelling from Vancouver to Mississauga"></a>
+<a href="https://jkyyang.github.io"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/banner-phone-dark.svg"><source media="(max-width: 600px)" srcset="images/banner-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img src="images/banner.svg" width="100%" alt="Jack Yang. A CPKC freight train and a Porter plane pass the Toronto skyline"></picture></a>
 
-# Jack Yang
+I build software for messy systems: rail networks, data pipelines, a garden full of sensors.<br>I'm finishing an M.Eng. in computer science at McMaster University and do human-computer interaction research.<br>**I'm seeking new grad roles in software, data and AI from April 2027.**
 
-I build software for people who have to make sense of messy systems: rail networks, data pipelines, a garden full of sensors.
+<a href="https://jkyyang.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-website-dark.svg"><img src="images/link-website.svg" height="24" alt="Website"></picture></a> <a href="mailto:jackyyang320@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-email-dark.svg"><img src="images/link-email.svg" height="24" alt="Email"></picture></a> <a href="https://www.linkedin.com/in/jkyyang"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-linkedin-dark.svg"><img src="images/link-linkedin.svg" height="24" alt="LinkedIn"></picture></a> <a href="https://scholar.google.ca/citations?user=KqMkTxcAAAAJ"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-scholar-dark.svg"><img src="images/link-scholar.svg" height="24" alt="Google Scholar"></picture></a> <a href="https://steamcommunity.com/profiles/76561198835196488"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-steam-dark.svg"><img src="images/link-steam.svg" height="24" alt="Steam"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="images/link-discord-dark.svg"><img src="images/link-discord.svg" height="24" alt="Discord: jkyyang"></picture>
 
-I'm finishing an M.Eng. in computer science at McMaster University, where I also do human-computer interaction research. I'm looking for a full-time software, data or AI engineering role from May 2027.
+### Projects
 
-<a href="https://jkyyang.github.io"><img src="website.svg" height="34" alt="Website"></a>&nbsp;
-<a href="https://www.linkedin.com/in/jkyyang"><img src="linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp;
-<a href="https://scholar.google.ca/citations?user=KqMkTxcAAAAJ"><img src="scholar.svg" height="34" alt="Google Scholar"></a>&nbsp;
-<a href="mailto:jackyyang320@gmail.com"><img src="email.svg" height="34" alt="Email"></a>
+<a href="https://visnarn.vercel.app"><img align="left" width="340" src="images/visnarn.webp" alt="VisNARN at night: a route from Taylor, Texas to North Little Rock, Arkansas"></a>
 
-## Projects
-
-<a href="https://visnarn.vercel.app"><img src="images/visnarn.webp" width="100%" alt="VisNARN at night: a route from Taylor, Texas to North Little Rock, Arkansas"></a>
-
-### [VisNARN](https://github.com/jkyyang/VisNarn)
-
-A route planner for the North American rail network, on real track.
+**VisNARN**<br>A route planner for the North American rail network, on real track. Used at Procor (UTLX, Marmon Rail).
 
 TypeScript, Node.js, PostgreSQL
 
-<br>
+<a href="https://visnarn.vercel.app"><img src="images/open-planner.svg" height="32" alt="Open the planner"></a> <a href="https://github.com/jkyyang/VisNarn"><picture><source media="(prefers-color-scheme: dark)" srcset="images/code-dark.svg"><img src="images/code.svg" height="32" alt="Code"></picture></a><br clear="all">
 
-<img src="images/meetingrole.webp" width="100%" alt="A MeetingRole meeting: three people, sticky notes on a shared board, and the assistant answering a question with two sources">
+<picture><img align="left" width="340" src="images/meetingrole.webp" alt="A MeetingRole meeting: three people, sticky notes on a shared board, and the assistant answering a question with two sources"></picture>
 
-### MeetingRole
+**MeetingRole**<br>A meeting room with a live transcript, a shared board and an assistant that cites its sources.
 
-A meeting room with a live transcript, a shared board and an assistant that cites its sources.
+TypeScript, React, LiveKit, MongoDB<br clear="all">
 
-TypeScript, React, LiveKit, MongoDB
+<a href="https://turnerbox.info"><img align="left" width="340" src="images/turnerbox.webp" alt="A bright red TurnerBox on a plant pot among flowers and long grass"></a>
 
-<br>
-
-<a href="https://turnerbox.info"><img src="images/turnerbox.webp" width="100%" alt="A bright red TurnerBox on a plant pot among flowers and long grass"></a>
-
-### [TurnerBox](https://turnerbox.info)
-
-A camera box that watches a garden, made with the Everyday Design Studio at Simon Fraser University. I worked on the firmware, server and dashboard.
+**TurnerBox**<br>A camera box that watches a garden, made with the Everyday Design Studio at Simon Fraser University. I worked on the firmware, server and dashboard.
 
 ESP32-CAM, Django, React, AWS
 
-## Papers
+<a href="https://turnerbox.info"><img src="images/visit-turnerbox.svg" height="32" alt="Visit TurnerBox"></a><br clear="all">
 
-[Exploring Collaborative Podcast Creation](https://doi.org/10.1145/3799443)<br>
-2026 · Proceedings of the ACM on Human-Computer Interaction
+### Papers
 
-[ReflexGest: Recognizing Hand Gestures Under VLC-Capable Lamps](https://doi.org/10.1109/tmc.2025.3545340)<br>
-2025 · IEEE Transactions on Mobile Computing
+[Exploring Collaborative Podcast Creation](https://doi.org/10.1145/3799443)<br>2026, Proceedings of the ACM on Human-Computer Interaction
 
-[Learning Long-form Video Prior via Generative Pre-Training](https://arxiv.org/abs/2404.15909)<br>
-2024 · arXiv
+[ReflexGest: Recognizing Hand Gestures Under VLC-Capable Lamps](https://doi.org/10.1109/tmc.2025.3545340)<br>2025, IEEE Transactions on Mobile Computing
+
+[Learning Long-form Video Prior via Generative Pre-Training](https://arxiv.org/abs/2404.15909)<br>2024, arXiv
